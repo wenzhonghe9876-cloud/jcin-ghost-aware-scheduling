@@ -1,3 +1,21 @@
+# 多径鬼影环境下基于异常历史的多雷达协同无人机定位通信调度
+
+**Anomaly History–Aware Communication Scheduling for Cooperative Multi-Radar UAV Localization Under Multipath**
+
+Journal of Communications and Information Networks（JCIN）｜研究方案定稿
+
+## 一、综合评价
+
+**建议有条件立项，优先验证异常历史能否改善补传选择。** 当融合中心已经掌握当前滤波状态、异常幅度、连续报警时长和信息年龄时，保留更早的观测顺序，能否在相同通信预算下减少未来一段时间内的定位错误？这一问题将无人机多径观测的可靠性与通信资源分配直接联系起来。
+
+方法上采用固定感知模型、配对回放和轻量收益预测。首版只研究一次额外通信请求，便于分离传输内容、历史信息和评价窗口各自的作用。连续错误风险用于检验实际效果。三个月内以完成可复现实验和英文初稿为目标，前提是能够重建未被选择的观测和融合状态。当前尚无正式实验结论。
+
+
+[阅读完整研究大纲（JCIN_Final.md）](./JCIN_Final.md)
+
+<details>
+<summary>历史版本 · v0.2 讨论稿</summary>
+
 # 多径鬼影环境下基于强化学习的通信受限多雷达协同无人机定位方法
 
 **Ghost-Aware Reinforcement Learning for Communication-Constrained Multi-Radar Cooperative UAV Localization**
@@ -217,3 +235,6 @@ $L_t$ 对全部真实目标取平均，匹配成功时计归一化平方位置�
 ## VII. Conclusion｜结论写作边界
 
 最终回答三个问题：哪些异常值得增加通信，何时应优先获取另一站的检测而非升级当前站的特征，以及长期调度在哪些网络条件下产生可重复的收益。若 C5 与 C7 表现相当，论文将据实讨论简单策略的适用范围，并重新评估标题中强化学习的必要性。
+
+
+</details>
